@@ -1,5 +1,5 @@
 ---
-title: Homework 1 -- Розв'язування математичних задач українською мовою
+title: Homework 4 -- Розв'язування математичних задач українською мовою
 author: Sofiia Pereima
 course: Artificial Intelligence · UCU
 date: 2026-12-13
