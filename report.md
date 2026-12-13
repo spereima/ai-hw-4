@@ -55,7 +55,7 @@ date: 2026-12-13
 2. Підключити дані змагання (`train.csv`, `test.csv`, `sample_submission.csv`).
 3. Увімкнути GPU T4 та Internet.
 4. Додати Hugging Face token у Kaggle Secrets під назвою `hf_token`.
-5. Послідовно виконати всі клітинки notebook (Run All). Результати експериментів, графіки та файли submission зберігаються у `/kaggle/working/hw4/`.
+5. Послідовно виконати всі клітинки notebook (Run All). Результати експериментів, графіки та файли submission зберігатимуться у `/kaggle/working/hw4/`.
 
 Навчені адаптери доступні на Hugging Face: [початковий LoRA](https://huggingface.co/spereima/ucu-hw4-math-lora) та [code-distilled LoRA](https://huggingface.co/spereima/ucu-hw4-code-distilled-lora).
 
