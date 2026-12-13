@@ -47,7 +47,15 @@ date: 2026-12-13
 
 ## Conclusion
 
-Найкращий результат на валідації отримала при комбінуванні моделей, а не при додатковому навчанні. Ensemble покращив accuracy на 18,30 відсоткового пункту порівняно з початковим baseline. Для фінальної здачі підготувала `submission_ensemble.csv` та `submission_optimized.csv`. Результат 95,75% стосується валідації, а не тестової вибірки.
+Найкращий результат на валідації отримала при комбінуванні передбачень базової та донавченої моделей. Ensemble покращив accuracy на 18,30 відсоткового пункту порівняно з початковим baseline. Для фінальної здачі підготувала `submission_ensemble.csv` та `submission_optimized.csv`. Результат 95,75% стосується валідації, а не тестової вибірки.
 
-Для відтворення експериментів потрібно підключити дані змагання до Kaggle Notebook, увімкнути GPU та Internet, додати секрет `hf_token` і послідовно виконати клітинки notebook у папці `notebooks/`. Навчені адаптери доступні на Hugging Face: [початковий LoRA](https://huggingface.co/spereima/ucu-hw4-math-lora) та [code-distilled LoRA](https://huggingface.co/spereima/ucu-hw4-code-distilled-lora).
+**Run instructions.** Для відтворення експериментів потрібно:
+
+1. Відкрити notebook з папки `notebooks/` у Kaggle.
+2. Підключити дані змагання (`train.csv`, `test.csv`, `sample_submission.csv`).
+3. Увімкнути GPU T4 та Internet.
+4. Додати Hugging Face token у Kaggle Secrets під назвою `hf_token`.
+5. Послідовно виконати всі клітинки notebook (Run All). Результати експериментів, графіки та файли submission зберігаються у `/kaggle/working/hw4/`.
+
+Навчені адаптери доступні на Hugging Face: [початковий LoRA](https://huggingface.co/spereima/ucu-hw4-math-lora) та [code-distilled LoRA](https://huggingface.co/spereima/ucu-hw4-code-distilled-lora).
 
